@@ -1,0 +1,40 @@
+# Bank Marketing Campaign - Machine Learning Prediction App
+
+Bu proje, banka direkt pazarlama kampanyalarının (telefon aramaları) başarısını tahmin etmek için geliştirilmiş bir makine öğrenmesi uygulamasıdır. Veri setindeki dengesizlik SMOTE yöntemiyle ele alınmış, özellik seçimi ve ölçekleme işlemleri sonrası eğitilen model Streamlit platformu üzerinde canlıya alınmıştır.
+
+🚀 **Canlı Uygulama:** [Bank Marketing ML Predictor](https://bank-marketing-ml-ysn.streamlit.app/)
+
+---
+
+## 📌 Proje Özellikleri
+
+- **Veri Seti:** Bank Marketing Dataset (`bank-additional.csv`)
+- **Yöntemler:** Data Preprocessing, One-Hot Encoding, StandardScaler, SMOTE (Class Imbalance Handling), Feature Selection (SelectKBest)
+- **Arayüz & Yayın:** Streamlit & Streamlit Cloud Deployment
+
+---
+
+## 📁 Proje Yapısı
+├── Project/
+│   ├── ADA442_v3.ipynb         # Model eğitimi ve veri analizi notebook'u
+│   ├── deploy.py               # Streamlit web arayüzü
+│   ├── prediction_deploy.sav   # Eğitilmiş makine öğrenmesi modeli
+│   ├── bank-additional.csv     # Veri seti
+│   └── requirements.txt        # Gerekli Kütüphaneler
+└── README.md
+
+## 🛠️ Yerel Kurulum (Local Setup)
+
+1. Depoyu klonlayın:
+   ```bash
+   git clone [https://github.com/YasinAnber/Machie_Learning_Project.git](https://github.com/YasinAnber/Machie_Learning_Project.git)
+   cd Machie_Learning_Project
+
+   Gerekli kütüphaneleri yükleyin:
+
+Bash
+pip install -r Project/requirements.txt
+Uygulamayı çalıştırın:
+
+Bash
+streamlit run Project/deploy.py
